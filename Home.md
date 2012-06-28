@@ -1,1 +1,5 @@
-Welcome to the JibbrJabbr wiki!
+JibbrJabbr
+
+a java server with no baggage
+
+tingly
