@@ -1,4 +1,4 @@
-JibbrJabbr - a javascript programming environment for web programming
+JibbrJabbr - a javascript environment for web programming
 
 the underlying server is built on top of webbit, rhino, jsoup, jquery, and picocontainer (amongst others)
 
